@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">interview_pertama</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_title">Quote of The Day</string>
+    <string name="favorites_title">My Favorites</string>
+    <string name="favorites_empty">No favorites yet.\nAdd a quote from the home screen.</string>
+    <string name="refresh">Refresh</string>
+    <string name="add_favorite">Add Favorite</string>
+    <string name="favorite_page">Favorites</string>
+    <string name="delete">Delete</string>
+    <string name="favorite_added">Favorite added</string>
+    <string name="favorite_already_exists">Already in favorites</string>
+    <string name="error_loading_quote">Failed to load quote: %1$s</string>
+    <string name="author_format">— %1$s</string>
+    <string name="saved_format">Saved: %1$s</string>
+    <string name="demo_controls">Buat Demo</string>
+    <string name="demo_hint">Pilih salah satu dari loading / error / normal</string>
+    <string name="demo_loading">Loading</string>
+    <string name="demo_error">Error</string>
+    <string name="demo_normal">Normal</string>
+    <string name="demo_error_message">Demo error message</string>
+    <string name="demo_error_favorites">Failed to load favorites (demo)</string>
+</resources>
